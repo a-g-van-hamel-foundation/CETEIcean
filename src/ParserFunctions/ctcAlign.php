@@ -61,6 +61,8 @@ class ctcAlign {
 		// can be loaded once through BeforePageDisplay
 		$parser->getOutput()->appendExtensionData( "ceteicean-module", "ext.ctc" );
 
+		$parser->getOutput()->updateCacheExpiry( 0 );
+
 		return [ $output, 'noparse' => true, 'isHTML' => true ];
 	}
 
