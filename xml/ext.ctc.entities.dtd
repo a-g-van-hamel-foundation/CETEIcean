@@ -44,6 +44,29 @@
 <!ENTITY Pdot "P<span class='h-for-dot-above'>h</span>" ><!ENTITY pdot "p<span class='h-for-dot-above'>h</span>" >
 <!ENTITY Sdot "Ṡ" ><!ENTITY sdot "ṡ" >
 <!ENTITY Tdot "Th" ><!ENTITY tdot "th" >
+<!ENTITY Adotbelow "Ạ" ><!ENTITY adotbelow "ạ" >
+<!ENTITY Bdotbelow "Ḅ" ><!ENTITY bdotbelow "ḅ" >
+<!ENTITY Cdotbelow "C̣" ><!ENTITY cdotbelow "c̣" >
+<!ENTITY Ddotbelow "Ḍ" ><!ENTITY ddotbelow "ḍ" >
+<!ENTITY Edotbelow "Ẹ" ><!ENTITY edotbelow "ẹ" >
+<!ENTITY Fdotbelow "Ḟ" ><!ENTITY fdotbelow "ḟ" >
+<!ENTITY Gdotbelow "Ḡ" ><!ENTITY gdotbelow "ḡ" >
+<!ENTITY Hdotbelow "Ḥ" ><!ENTITY hdotbelow "ḥ" >
+<!ENTITY Idotbelow "Ị" ><!ENTITY idotbelow "ị" >
+<!ENTITY Jdotbelow "J̣" ><!ENTITY jdotbelow "j̣" >
+<!ENTITY Kdotbelow "Ḳ" ><!ENTITY kdotbelow "ḳ" >
+<!ENTITY Ldotbelow "Ḷ" ><!ENTITY ldotbelow "ḷ" >
+<!ENTITY Mdotbelow "Ṃ" ><!ENTITY mdotbelow "ṃ" >
+<!ENTITY Ndotbelow "Ṇ" ><!ENTITY ndotbelow "ṇ" >
+<!ENTITY Odotbelow "Ọ" ><!ENTITY odotbelow "ọ" >
+<!ENTITY Pdotbelow "Ṗ" ><!ENTITY pdotbelow "ṗ" >
+<!ENTITY Rdotbelow "Ṛ" ><!ENTITY rdotbelow "ṛ" >
+<!ENTITY Sdotbelow "Ṣ" ><!ENTITY sdotbelow "ṣ" >
+<!ENTITY Tdotbelow "Ṭ" ><!ENTITY tdotbelow "ṭ" >
+<!ENTITY Udotbelow "Ụ" ><!ENTITY udotbelow "ụ" >
+<!ENTITY Wdotbelow "Ẉ" ><!ENTITY wdotbelow "ẉ" >
+<!ENTITY Vdotbelow "Ṿ" ><!ENTITY vdotbelow "ṿ" >
+<!ENTITY Ydotbelow "Ỵ" ><!ENTITY ydotbelow "ỵ" >
 <!ENTITY eogon "ę" ><!ENTITY Eogon "Ę" >
 <!ENTITY Acaron "Ǎ"><!ENTITY acaron "ǎ">
 <!ENTITY Ccaron "Č"><!ENTITY ccaron "č">
@@ -62,9 +85,11 @@
 <!ENTITY Icirc "Î"><!ENTITY icirc "î">
 <!ENTITY Ocirc "Õ"><!ENTITY ocirc "ô">
 <!ENTITY Ucirc "Û"><!ENTITY ucirc "û">
-
+<!ENTITY emg "ɱ"><!ENTITY Emg "Ɱ">
+<!ENTITY eng "ŋ"><!ENTITY Eng "Ŋ">
 <!ENTITY oslash "ø"><!ENTITY Oslash "Ø">
-
+<!ENTITY thorn "þ"><!ENTITY Thorn "Þ">
+<!ENTITY eth "ð"><!ENTITY Eth "Ð">
 <!ENTITY hellip "…">
 <!ENTITY CzzzzzFil "[Filíocht]"><!ENTITY CzzzzzPrós "[Prós]">
 <!ENTITY frac12 "½"><!ENTITY frac13 "⅓"><!ENTITY frac14 "¼"><!ENTITY frac15 "<small>1/5</small>">
