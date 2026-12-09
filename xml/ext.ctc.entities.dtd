@@ -1,39 +1,121 @@
 <!DOCTYPE TEI [
-<!ENTITY ampersir "⁊" >
-<!ENTITY lstrok "ƚ">
-<!ENTITY v6 "Ỽ">
-<!ENTITY ndash "–"><!ENTITY mdash "—">
+<!ENTITY et "⁊" > <!-- 204A GenPunct LATIN ABBREVIATION SIGN SMALL ET -->
+<!ENTITY ampersir "⁊" > <!-- common on CELT -->
+<!ENTITY autem "h̔" > <!-- substitute per Vienna Bede (Graz); can be replaced with MUFI: E8A3 PUA-4 LATIN ABBREVIATION SIGN AUTEM -->
+<!ENTITY apomod "ʼ" ><!-- 02BC ModifPunct MODIFIER LETTER APOSTROPHE -->
+<!ENTITY conbase "ↄ"><!-- 2184 NumbFo LATIN ABBREVIATION SIGN SMALL CON -->
+<!ENTITY CONbase "Ↄ"><!-- 2183 NumbFo LATIN ABBREVIATION SIGN CAPITAL CON -->
+<!ENTITY condes "ꝯ" > <!-- A76F LatExtD LATIN SMALL LETTER CON -->
+<!ENTITY CONdes "Ꝯ" > <!-- A76E LatExtD LATIN CAPITAL LETTER CON -->
+<!ENTITY condot "ꜿ"> <!-- A73F LatExtD LATIN SMALL LETTER REVERSED C WITH DOT -->
+<!ENTITY CONdot "Ꜿ"> <!-- A73E LatExtD LATIN CAPITAL LETTER REVERSED C WITH DOT -->
+<!ENTITY enim "⫲" ><!-- custom; per Vienna Bede, not in MUFI -->
+<!ENTITY esse "≈" > <!-- LATIN ABBREVIATION SIGN ESSE -->
+<!ENTITY est "∻" > <!-- LATIN ABBREVIATION SIGN EST -->
+<!ENTITY etfin "ꝫ" > <!-- A76B LatExtD LATIN SMALL LETTER ET -->
+<!ENTITY ETfin "Ꝫ" > <!-- A76A LatExtD LATIN CAPITAL LETTER ET -->
+<!ENTITY rum "ꝝ" > <!-- A75D LatExtD LATIN SMALL LETTER RUM ROTUNDA -->
+<!ENTITY RUM "Ꝝ" > <!-- A75C LatExtD LATIN CAPITAL LETTER RUM ROTUNDA -->
+<!ENTITY usmod "ꝰ"> <!-- A770 LatExtD MODIFIER LETTER US -->
+<!-- WELSH -->
+<!ENTITY vwelsh "ỽ"><!ENTITY Vwelsh "Ỽ">
+<!ENTITY v6 "Ỽ"> <!-- custom -->
+<!ENTITY Dd "Dd"><!ENTITY dd "dd">
+<!ENTITY Ll "Ld"><!ENTITY ll "ll">
+<!ENTITY yrgmainstrok ""> <!-- MUFI: F233 PUA-var LATIN SMALL LETTER Y WITH RIGHT MAIN STROKE -->
+<!ENTITY Yloop "Ỿ"> <!-- 1EFE LatExtAdd LATIN CAPITAL LETTER Y WITH LOOP -->
+<!ENTITY yloop "ỿ"> <!-- 1EFF LatExtAdd LATIN SMALL LETTER Y WITH LOOP -->
+<!-- MISC -->
+<!ENTITY emg "ɱ"><!ENTITY Emg "Ɱ"> <!-- custom -->
+<!ENTITY eng "ŋ"><!ENTITY Eng "Ŋ">
+<!ENTITY oslash "ø"><!ENTITY Oslash "Ø">
+<!ENTITY thorn "þ"><!ENTITY Thorn "Þ">
+<!ENTITY eth "ð"><!ENTITY Eth "Ð">
+<!ENTITY Jnodot "J" ><!-- -->
+<!ENTITY jnodot "ȷ" ><!-- 0237 LatExtB LATIN SMALL LETTER DOTLESS J -->
+<!ENTITY CzzzzzFil "[Filíocht]"><!ENTITY CzzzzzPrós "[Prós]"><!-- custom entity used by Corpas Stairiúil na Gaeilge -->
+<!-- PUNCTUATION -->
+<!ENTITY hellip "…">
+<!ENTITY ndash "–">
+<!ENTITY mdash "—">
+<!ENTITY middot "·">
+<!ENTITY hyphpoint "‧">
+<!ENTITY tridotupw "∴">
+<!ENTITY tridotdw "∵">
+<!ENTITY lozengedot "⁘">
+<!ENTITY verbar "|"><!ENTITY Verbar "‖">
+<!ENTITY fracsol "⁄">
+<!ENTITY dblsol "⫽">
+<!-- LIGATURES -->
 <!ENTITY aelig "æ" ><!ENTITY AElig "Æ" >
 <!ENTITY oelig "œ" ><!ENTITY OElig "Œ" >
-<!ENTITY amacr "ā" ><!ENTITY Amacr "Ā" >
-<!ENTITY amacr "ā" ><!ENTITY Amacr "Ā" >
-<!ENTITY emacr "ē" ><!ENTITY Emacr "Ē" >
-<!ENTITY imacr "ī" ><!ENTITY Imacr "Ī" >
-<!ENTITY omacr "ō" ><!ENTITY Omacr "Ō" >
-<!ENTITY umacr "ū" ><!ENTITY Umacr "Ū" >
-<!ENTITY smacr "s̄" ><!ENTITY Smacr "S̄" >
-<!ENTITY mmacr "m̄" ><!ENTITY Mmacr "M̃" >
-<!ENTITY nmacr "n̄" ><!ENTITY Nmacr "N̄" >
-<!ENTITY rmacr "r̃" ><!ENTITY Rmacr "R̃" >
+<!-- ACCENTED CHARACTERS -->
+<!-- with stroke or horizontal bar -->
+<!ENTITY Btrok "Ƀ"><!ENTITY bstrok "ƀ">
+<!ENTITY Dstrok "Đ"><!ENTITY dstrok "đ">
+<!ENTITY Gstrok "Ǥ"><!ENTITY gstrok "ǥ">
+<!ENTITY Hstrok "Ħ"><!ENTITY hstrok "ħ">
+<!ENTITY Istrok "Ɨ"><!ENTITY istrok "ɨ">
+<!ENTITY Jstrok "Ɉ"><!ENTITY jstrok "ɉ">
+<!ENTITY jnodotstrok "ɟ" ><!-- 025F IPAExt LATIN SMALL LETTER DOTLESS J WITH STROKE -->
+<!ENTITY Lbar "Ƚ"><!-- 023D LatExtB LATIN CAPITAL LETTER L WITH BAR; cf. high stroke Ꝉ -->
+<!ENTITY lbar "ƚ"><!-- 019A LatExtB LATIN SMALL LETTER L WITH BAR -->
+<!ENTITY Lstrok "Ł"><!-- 0141 LatExtA LATIN CAPITAL LETTER L WITH STROKE -->
+<!ENTITY lstrok "ł"><!-- 0142 LatExtA LATIN SMALL LETTER L WITH STROKE -->
+<!ENTITY Tstrok "Ŧ"><!ENTITY tstrok "ŧ">
+<!ENTITY Ystrok "Ɏ"><!ENTITY ystrok "ɏ">
+<!ENTITY zstrok "ƶ"><!ENTITY Zstrok "Ƶ">
+<!-- with macron -->
 <!ENTITY macr " " >
+<!ENTITY amacr "ā" ><!ENTITY Amacr "Ā" >
+<!ENTITY amacr "ā" ><!ENTITY Amacr "Ā" >
+<!ENTITY bmacr "b̄" ><!ENTITY Bmacr "B̄" >
+<!ENTITY cmacr "c̄" ><!ENTITY Cmacr "C̄" >
+<!ENTITY dmacr "d̄" ><!ENTITY Dmacr "D̄" >
+<!ENTITY emacr "ē" ><!ENTITY Emacr "Ē" >
+<!ENTITY fmacr "f̄" ><!ENTITY Fmacr "F̄" >
+<!ENTITY gmacr "ḡ" ><!ENTITY Gmacr "Ḡ" >
+<!ENTITY hmacr "h̄" ><!ENTITY Hmacr "H̄" >
+<!ENTITY imacr "ī" ><!ENTITY Imacr "Ī" >
+<!ENTITY jmacr "j̄" ><!ENTITY Jmacr "J̄" >
+<!ENTITY kmacr "k̄" ><!ENTITY Kmacr "K̄" >
+<!ENTITY lmacr "l̄" ><!ENTITY Lmacr "L̄" >
+<!ENTITY mmacr "m̄" ><!ENTITY Mmacr "M̄" >
+<!ENTITY nmacr "n̄" ><!ENTITY Nmacr "N̄" >
+<!ENTITY omacr "ō" ><!ENTITY Omacr "Ō" >
+<!ENTITY pmacr "p̄" ><!ENTITY Pmacr "P̄" >
+<!ENTITY qmacr "q̄" ><!ENTITY Qmacr "Q̄" >
+<!ENTITY rmacr "r̄" ><!ENTITY Rmacr "R̄" ><!-- combining character -->
+<!ENTITY smacr "s̄" ><!ENTITY Smacr "S̄" >
+<!ENTITY tmacr "t̄" ><!ENTITY Tmacr "T̄" >
+<!ENTITY umacr "ū" ><!ENTITY Umacr "Ū" >
+<!ENTITY vmacr "v̄" ><!ENTITY Vmacr "V̄" >
+<!ENTITY wmacr "w̄" ><!ENTITY Wmacr "W̄" >
+<!ENTITY xmacr "x̄" ><!ENTITY Xmacr "X̄" >
+<!ENTITY ymacr "ȳ" ><!ENTITY Ymacr "Ȳ" >
+<!ENTITY zmacr "z̄" ><!ENTITY Zmacr "Z̄" >
+<!-- accent grave -->
 <!ENTITY aacute "á" ><!ENTITY Aacute "Á" >
 <!ENTITY eacute "é" ><!ENTITY Eacute "É" >
 <!ENTITY iacute "í" ><!ENTITY Iacute "Í" >
 <!ENTITY oacute "ó" ><!ENTITY Oacute "Ó" >
 <!ENTITY uacute "ú" ><!ENTITY Uacute "Ú" >
 <!ENTITY yacute "ý" ><!ENTITY Yacute "Ý" >
+<!-- accent grave -->
 <!ENTITY Agrave "À" ><!ENTITY agrave "à" >
 <!ENTITY Egrave "È" ><!ENTITY egrave "è" >
 <!ENTITY Igrave "Ì" ><!ENTITY igrave "ì" >
 <!ENTITY Ograve "Ò" ><!ENTITY ograve "ò" >
 <!ENTITY Ugrave "Ù" ><!ENTITY ugrave "ù" >
 <!ENTITY Ugrave "Ỳ" ><!ENTITY ugrave "ỳ" >
-<!ENTITY auml "ä" ><!ENTITY Auml "Ä" >
-<!ENTITY euml "ë" ><!ENTITY Euml "Ë" >
-<!ENTITY iuml "ï" ><!ENTITY Iuml "Ï" >
-<!ENTITY ouml "ö" ><!ENTITY Ouml "Ö" >
-<!ENTITY uuml "ü" ><!ENTITY Uuml "Ü" >
-<!ENTITY yuml "ÿ" ><!ENTITY Yuml "Ÿ" >
+<!-- diaeresis / umlaut -->
+<!ENTITY Auml "Ä" ><!ENTITY auml "ä" >
+<!ENTITY Euml "Ë" ><!ENTITY euml "ë" >
+<!ENTITY Iuml "Ï" ><!ENTITY iuml "ï" >
+<!ENTITY Ouml "Ö" ><!ENTITY ouml "ö" >
+<!ENTITY Uuml "Ü" ><!ENTITY uuml "ü" >
+<!ENTITY Yuml "Ÿ" ><!ENTITY yuml "ÿ" >
+<!-- dot above, adapted for Irish but not necessarily suitable for other languages -->
 <!ENTITY Bdot "Bh" ><!ENTITY bdot "bh" >
 <!ENTITY Cdot "Ch" ><!ENTITY cdot "ch" >
 <!ENTITY Ddot "Dh" ><!ENTITY ddot "dh" >
@@ -44,30 +126,32 @@
 <!ENTITY Pdot "P<span class='h-for-dot-above'>h</span>" ><!ENTITY pdot "p<span class='h-for-dot-above'>h</span>" >
 <!ENTITY Sdot "Ṡ" ><!ENTITY sdot "ṡ" >
 <!ENTITY Tdot "Th" ><!ENTITY tdot "th" >
-<!ENTITY Adotbelow "Ạ" ><!ENTITY adotbelow "ạ" >
-<!ENTITY Bdotbelow "Ḅ" ><!ENTITY bdotbelow "ḅ" >
-<!ENTITY Cdotbelow "C̣" ><!ENTITY cdotbelow "c̣" >
-<!ENTITY Ddotbelow "Ḍ" ><!ENTITY ddotbelow "ḍ" >
-<!ENTITY Edotbelow "Ẹ" ><!ENTITY edotbelow "ẹ" >
-<!ENTITY Fdotbelow "Ḟ" ><!ENTITY fdotbelow "ḟ" >
-<!ENTITY Gdotbelow "Ḡ" ><!ENTITY gdotbelow "ḡ" >
-<!ENTITY Hdotbelow "Ḥ" ><!ENTITY hdotbelow "ḥ" >
-<!ENTITY Idotbelow "Ị" ><!ENTITY idotbelow "ị" >
-<!ENTITY Jdotbelow "J̣" ><!ENTITY jdotbelow "j̣" >
-<!ENTITY Kdotbelow "Ḳ" ><!ENTITY kdotbelow "ḳ" >
-<!ENTITY Ldotbelow "Ḷ" ><!ENTITY ldotbelow "ḷ" >
-<!ENTITY Mdotbelow "Ṃ" ><!ENTITY mdotbelow "ṃ" >
-<!ENTITY Ndotbelow "Ṇ" ><!ENTITY ndotbelow "ṇ" >
-<!ENTITY Odotbelow "Ọ" ><!ENTITY odotbelow "ọ" >
-<!ENTITY Pdotbelow "Ṗ" ><!ENTITY pdotbelow "ṗ" >
-<!ENTITY Rdotbelow "Ṛ" ><!ENTITY rdotbelow "ṛ" >
-<!ENTITY Sdotbelow "Ṣ" ><!ENTITY sdotbelow "ṣ" >
-<!ENTITY Tdotbelow "Ṭ" ><!ENTITY tdotbelow "ṭ" >
-<!ENTITY Udotbelow "Ụ" ><!ENTITY udotbelow "ụ" >
-<!ENTITY Wdotbelow "Ẉ" ><!ENTITY wdotbelow "ẉ" >
-<!ENTITY Vdotbelow "Ṿ" ><!ENTITY vdotbelow "ṿ" >
-<!ENTITY Ydotbelow "Ỵ" ><!ENTITY ydotbelow "ỵ" >
-<!ENTITY eogon "ę" ><!ENTITY Eogon "Ę" >
+<!ENTITY Ydot "Ẏ" ><!ENTITY ydot "ẏ" >
+<!-- dot below -->
+<!ENTITY Adotbl "Ạ" ><!ENTITY adotbl "ạ" >
+<!ENTITY Bdotbl "Ḅ" ><!ENTITY bdotbl "ḅ" >
+<!ENTITY Cdotbl "C̣" ><!ENTITY cdotbl "c̣" >
+<!ENTITY Ddotbl "Ḍ" ><!ENTITY ddotbl "ḍ" >
+<!ENTITY Edotbl "Ẹ" ><!ENTITY edotbl "ẹ" >
+<!ENTITY Fdotbl "Ḟ" ><!ENTITY fdotbl "ḟ" >
+<!ENTITY Gdotbl "Ḡ" ><!ENTITY gdotbl "ḡ" >
+<!ENTITY Hdotbl "Ḥ" ><!ENTITY hdotbl "ḥ" >
+<!ENTITY Idotbl "Ị" ><!ENTITY idotbl "ị" >
+<!ENTITY Jdotbl "J̣" ><!ENTITY jdotbl "j̣" >
+<!ENTITY Kdotbl "Ḳ" ><!ENTITY kdotbl "ḳ" >
+<!ENTITY Ldotbl "Ḷ" ><!ENTITY ldotbl "ḷ" >
+<!ENTITY Mdotbl "Ṃ" ><!ENTITY mdotbl "ṃ" >
+<!ENTITY Ndotbl "Ṇ" ><!ENTITY ndotbl "ṇ" >
+<!ENTITY Odotbl "Ọ" ><!ENTITY odotbl "ọ" >
+<!ENTITY Pdotbl "Ṗ" ><!ENTITY pdotbl "ṗ" >
+<!ENTITY Rdotbl "Ṛ" ><!ENTITY rdotbl "ṛ" >
+<!ENTITY Sdotbl "Ṣ" ><!ENTITY sdotbl "ṣ" >
+<!ENTITY Tdotbl "Ṭ" ><!ENTITY tdotbl "ṭ" >
+<!ENTITY Udotbl "Ụ" ><!ENTITY udotbl "ụ" >
+<!ENTITY Wdotbl "Ẉ" ><!ENTITY wdotbl "ẉ" >
+<!ENTITY Vdotbl "Ṿ" ><!ENTITY vdotbl "ṿ" >
+<!ENTITY Ydotbl "Ỵ" ><!ENTITY ydotbl "ỵ" >
+<!-- caron -->
 <!ENTITY Acaron "Ǎ"><!ENTITY acaron "ǎ">
 <!ENTITY Ccaron "Č"><!ENTITY ccaron "č">
 <!ENTITY Ecaron "Ě"><!ENTITY ecaron "ě" >
@@ -76,28 +160,27 @@
 <!ENTITY Ocaron "Ǒ"><!ENTITY ocaron "ǒ" >
 <!ENTITY Scaron "Š"><!ENTITY scaron "š" >
 <!ENTITY Ucaron "Ǔ"><!ENTITY ucaron "ǔ">
+<!-- ogonek / cedilla -->
+<!ENTITY Eogon "Ę" ><!ENTITY eogon "ę" >
+<!-- tilde above -->
 <!ENTITY Atilde "Ã"><!ENTITY atilde "ã">
 <!ENTITY Etilde "Ẽ"><!ENTITY etilde "ẽ">
 <!ENTITY Ntilde "Ñ"><!ENTITY ntilde "ñ">
 <!ENTITY Otilde "Õ"><!ENTITY otilde "õ">
+<!-- tilde through shaft -->
+<!ENTITY dtildemed "ᵭ"><!-- custom; cf dstrok; may not stay -->
+<!-- circumflex -->
 <!ENTITY Acirc "Â"><!ENTITY acirc "â">
 <!ENTITY Ecirc "Ê"><!ENTITY ecirc "ê">
 <!ENTITY Icirc "Î"><!ENTITY icirc "î">
 <!ENTITY Ocirc "Õ"><!ENTITY ocirc "ô">
-<!ENTITY Ucirc "Û"><!ENTITY ucirc "û">
-<!ENTITY emg "ɱ"><!ENTITY Emg "Ɱ">
-<!ENTITY eng "ŋ"><!ENTITY Eng "Ŋ">
-<!ENTITY oslash "ø"><!ENTITY Oslash "Ø">
-<!ENTITY thorn "þ"><!ENTITY Thorn "Þ">
-<!ENTITY eth "ð"><!ENTITY Eth "Ð">
-<!ENTITY hellip "…">
-<!ENTITY CzzzzzFil "[Filíocht]"><!ENTITY CzzzzzPrós "[Prós]">
-<!ENTITY frac12 "½"><!ENTITY frac13 "⅓"><!ENTITY frac14 "¼"><!ENTITY frac15 "<small>1/5</small>">
-
+<!ENTITY Ucirc "Û"><!ENTITY ucirc "û">m
+<!-- numerical, fractional -->
+<!ENTITY frac12 "½"><!ENTITY frac13 "⅓"><!ENTITY frac14 "¼"><!ENTITY frac34 "¾">
+<!ENTITY frac15 "<small>1/5</small>">
 <!-- iso-grk1.ent (initially distributed with DocBook XML DTD V4.1.1beta1) -->
 <!-- Derived from the corresponding ISO 8879 standard entity set
 and the Unicode character mappings provided by Sebastian Rahtz -->
-
 <!ENTITY agr	"&#x03B1;"> <!--  -->
 <!ENTITY Agr	"&#x0391;"> <!-- GREEK CAPITAL LETTER ALPHA -->
 <!ENTITY bgr	"&#x03B2;"> <!-- GREEK SMALL LETTER BETA -->
