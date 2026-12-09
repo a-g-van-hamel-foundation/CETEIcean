@@ -174,7 +174,7 @@
 <!ENTITY Ecirc "Ê"><!ENTITY ecirc "ê">
 <!ENTITY Icirc "Î"><!ENTITY icirc "î">
 <!ENTITY Ocirc "Õ"><!ENTITY ocirc "ô">
-<!ENTITY Ucirc "Û"><!ENTITY ucirc "û">m
+<!ENTITY Ucirc "Û"><!ENTITY ucirc "û">
 <!-- numerical, fractional -->
 <!ENTITY frac12 "½"><!ENTITY frac13 "⅓"><!ENTITY frac14 "¼"><!ENTITY frac34 "¾">
 <!ENTITY frac15 "<small>1/5</small>">
